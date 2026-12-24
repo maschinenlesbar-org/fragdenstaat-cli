@@ -248,7 +248,7 @@ exporting documents.
 
 ## Licensing
 
-Code is dual-licensed **AGPL-3.0-or-later OR commercial** — see
+Code is licensed under **AGPL-3.0-or-later** — see
 [LICENSING.md](LICENSING.md). No external code contributions are accepted
 ([CONTRIBUTING.md](CONTRIBUTING.md)); bug reports and AGPL forks are welcome. The
 *data* is governed separately by the provider — see [DATA_LICENSE.md](DATA_LICENSE.md).

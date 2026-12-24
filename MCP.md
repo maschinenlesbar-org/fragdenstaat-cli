@@ -156,7 +156,7 @@ per call (`offset`, `limit`).
 
 ## Licence
 
-Code: AGPL-3.0-or-later or commercial
+Code: AGPL-3.0-or-later
 ([LICENSING.md](https://github.com/maschinenlesbar-org/fragdenstaat-cli/blob/main/LICENSING.md)).
 Data: there is no single licence over FragDenStaat's data, and the API gives none per record
 ([DATA_LICENSE.md](https://github.com/maschinenlesbar-org/fragdenstaat-cli/blob/main/DATA_LICENSE.md)).
