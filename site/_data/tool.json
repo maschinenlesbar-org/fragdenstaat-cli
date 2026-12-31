@@ -1,0 +1,15 @@
+{
+  "repo": "fragdenstaat-cli",
+  "bin": "fragdenstaat",
+  "example": "fragdenstaat request search --q \"Videoüberwachung\" --limit 5",
+  "de": {
+    "title": "Anfragen nach dem Informationsfreiheitsgesetz",
+    "by": "FragDenStaat",
+    "text": "`fragdenstaat` sucht Anfragen, die Menschen über FragDenStaat an Behörden gestellt haben, und zeigt den Schriftwechsel."
+  },
+  "en": {
+    "title": "Freedom of information requests",
+    "by": "FragDenStaat",
+    "text": "`fragdenstaat` finds requests that people sent to authorities through FragDenStaat and shows the correspondence."
+  }
+}
